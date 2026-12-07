@@ -47,4 +47,35 @@ in boolean 1 => true , 0 => false
 // console.log("after change data of the logged in =>", booleanloggedin);
 // console.log("after chnaged data of the logged in data type =>", typeof booleanloggedin);
 
-//
+// ==================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================================
+
+// let do some operation in this 
+
+let value = 3;
+let negvalue = -value;
+
+console.log(value);
+console.log(negvalue);
+
+console.log(value + negvalue); // sum 0
+console.log(typeof (value + negvalue)); // number 
+console.log(value - negvalue);  // minus 6
+console.log(value * negvalue);  // multi -9 
+console.log(value ** negvalue); // square 0.0373
+console.log(value / negvalue);  // devide -1 
+console.log(negvalue % value);  // module -0
+
+// lets do fun with strings 
+
+let str1 = "hello";
+let str2 = "world";
+
+let str3 = str1 + " " + str2;
+console.log(str3);
+
+console.log("1" + 2);
+console.log(1 + "2");
+console.log("1" + 2 + 2);
+console.log(1 + 2 + "2");
+
+console.log( (3 + 4) * 5 % 3);
